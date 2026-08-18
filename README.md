@@ -1,21 +1,41 @@
 <p align="center">
-  <img src="icons/icon128.png" width="110" alt="SpellCheck Open">
+  <a href="https://soul23.mx">
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo_wh.png">
+      <source
+        media="(prefers-color-scheme: light)"
+        srcset="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo_blk.png">
+      <img
+        src="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo_blk.png"
+        width="110"
+        alt="Soul:23">
+    </picture>
+  </a>
 </p>
+
 <h1 align="center">SpellCheck Open</h1>
+
 <p align="center">
-  Extensión de Chrome para corrección ortográfica multilingüe con diccionarios Hunspell locales 🔤
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Chrome_Extension-3a3a3a?style=flat-square&logo=googlechrome&logoColor=white" alt="Chrome Extension">
-  <img src="https://img.shields.io/badge/Manifest_V3-3a3a3a?style=flat-square&logo=json&logoColor=white" alt="Manifest V3">
-  <img src="https://img.shields.io/badge/JavaScript-3a3a3a?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Hunspell-3a3a3a?style=flat-square&logo=readthedocs&logoColor=white" alt="Hunspell">
-  <img src="https://img.shields.io/badge/Catppuccin-3a3a3a?style=flat-square&logo=catppuccin&logoColor=white" alt="Catppuccin">
+  Extensión de Chrome para corrección ortográfica multilingüe con diccionarios Hunspell locales.
 </p>
 
-Extensión de Chrome para corrección ortográfica multilingüe con diccionarios locales Hunspell. El texto se procesa en el navegador y no se envía a servidores externos.
+<p align="center">
+  <img src="https://img.shields.io/badge/Chrome_Extension-3a3a3a?style=flat-square&logo=googlechrome&logoColor=white">
+  <img src="https://img.shields.io/badge/Manifest_V3-3a3a3a?style=flat-square&logo=json&logoColor=white">
+  <img src="https://img.shields.io/badge/JavaScript-3a3a3a?style=flat-square&logo=javascript&logoColor=white">
+  <img src="https://img.shields.io/badge/Hunspell-3a3a3a?style=flat-square&logo=readthedocs&logoColor=white">
+  <img src="https://img.shields.io/badge/Catppuccin-3a3a3a?style=flat-square&logo=catppuccin&logoColor=white">
+</p>
 
-Los diccionarios principales del proyecto son español (`es`) e inglés (`en`). Español es el idioma principal de respaldo: si la detección automática no tiene suficientes coincidencias o hay empate, la extensión usa español cuando está instalado.
+---
+
+## Description
+
+Extensión de Chrome para corrección ortográfica multilingüe con diccionarios locales Hunspell: el texto se procesa en el navegador y no se envía a servidores externos, con soporte de múltiples diccionarios y tema Catppuccin.
+
+Manifest V3, JavaScript puro.
 
 ## Estado actual
 
